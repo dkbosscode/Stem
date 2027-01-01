@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>STEM Group | Third-Party Inspection, Certification &amp; NDT Services</title>
+  <meta name="description" content="STEM Group — Accredited Third-Party Inspection (TPI), Certification, NDT Testing, Expediting, and Conformity Assessment Services." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: {
+              900: '#071426',
+              800: '#0B1F3A',
+              700: '#132D52',
+            },
+            amberbrand: {
+              500: '#F59E0B',
+              600: '#D97706',
+              700: '#B45309',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <style>
+    .glass-nav {
+      background: rgba(11, 31, 58, 0.92);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+    }
+    .hero-grid {
+      background-image:
+        linear-gradient(to right, rgba(255,255,255,0.04) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255,255,255,0.04) 1px, transparent 1px);
+      background-size: 48px 48px;
+    }
+    .reveal {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-amberbrand-500 selection:text-navy-900">
+
+  <!-- Top Utility Bar -->
+  <div class="bg-navy-900 text-slate-300 text-xs border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-9 flex items-center justify-between">
+      <div class="flex items-center gap-4">
+        <a href="mailto:info@stemgroup.co.in" class="hover:text-amberbrand-500 transition flex items-center gap-1.5">
+          <i class="fa-solid fa-envelope text-amberbrand-500"></i>
+          <span>info@stemgroup.co.in</span>
+        </a>
+        <span class="hidden sm:inline text-white/20">|</span>
+        <span class="hidden sm:inline-flex items-center gap-1.5">
+          <i class="fa-solid fa-shield-halved text-amberbrand-500"></i>
+          <span>ISO/IEC 17020 Aligned Operations</span>
+        </span>
+      </div>
+      <div class="flex items-center gap-3">
+        <span class="inline-flex items-center gap-1.5 text-emerald-400 font-medium">
+          <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
+          24×7 Rapid Deployment
+        </span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Navigation -->
+  <header class="sticky top-0 z-40 glass-nav border-b border-white/10 shadow-lg">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <a href="#top" class="flex items-center gap-3 group">
+        <div class="w-10 h-10 rounded-lg bg-gradient-to-br from-amberbrand-500 to-amberbrand-600 text-navy-900 font-extrabold text-lg flex items-center justify-center shadow-md group-hover:scale-105 transition">
+          SG
+        </div>
+        <div>
+          <div class="text-white font-bold tracking-wide text-lg leading-tight">STEM <span class="text-amberbrand-500">GROUP</span></div>
+          <div class="text-[10px] text-slate-300 uppercase tracking-widest">Inspection &amp; Conformity</div>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-200">
+        <a href="#services" class="hover:text-amberbrand-500 transition">Services</a>
+        <a href="#capabilities" class="hover:text-amberbrand-500 transition">Capabilities</a>
+        <a href="#values" class="hover:text-amberbrand-500 transition">Core Values</a>
+        <a href="#contact" class="hover:text-amberbrand-500 transition">Contact</a>
+        <button onclick="openRFQModal()" class="ml-2 px-4 py-2 rounded-lg bg-amberbrand-500 hover:bg-amberbrand-600 text-navy-900 font-semibold shadow transition flex items-center gap-2">
+          <i class="fa-solid fa-file-signature"></i> Request Quote
+        </button>
+      </nav>
+
+      <button onclick="document.getElementById('mobileMenu').classList.toggle('hidden')" class="md:hidden text-white p-2 rounded-lg hover:bg-white/10">
+        <i class="fa-solid fa-bars text-xl"></i>
+      </button>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobileMenu" class="hidden md:hidden bg-navy-900 border-t border-white/10 px-4 py-4 space-y-3 text-sm">
+      <a href="#services" onclick="toggleMobileMenu()" class="block text-slate-200 hover:text-amberbrand-500">Services</a>
+      <a href="#capabilities" onclick="toggleMobileMenu()" class="block text-slate-200 hover:text-amberbrand-500">Capabilities</a>
+      <a href="#values" onclick="toggleMobileMenu()" class="block text-slate-200 hover:text-amberbrand-500">Core Values</a>
+      <a href="#contact" onclick="toggleMobileMenu()" class="block text-slate-200 hover:text-amberbrand-500">Contact</a>
+      <button onclick="toggleMobileMenu(); openRFQModal();" class="w-full py-2.5 rounded-lg bg-amberbrand-500 text-navy-900 font-semibold">Request Inspection Quote</button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="top" class="relative bg-navy-800 text-white overflow-hidden">
+    <div class="absolute inset-0 hero-grid opacity-70"></div>
+    <div class="absolute -top-24 -right-24 w-96 h-96 bg-amberbrand-500/15 rounded-full blur-3xl"></div>
+    <div class="absolute -bottom-24 -left-24 w-96 h-96 bg-sky-500/10 rounded-full blur-3xl"></div>
+
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-28">
+      <div class="grid lg:grid-cols-12 gap-12 items-center">
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-white/15 text-xs font-medium text-amberbrand-500">
+            <i class="fa-solid fa-certificate"></i>
+            Trusted Third-Party Inspection &amp; Technical Assurance
+          </div>
+          <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.1]">
+            Precision Inspection. <span class="text-amberbrand-500">Zero Compromise</span> on Quality.
+          </h1>
+          <p class="text-lg text-slate-300 max-w-2xl leading-relaxed">
+            STEM Group delivers independent Third-Party Inspection (TPI), NDT testing, vendor expediting, management certification, and conformity assessment across industrial, oil &amp; gas, power, and infrastructure projects.
+          </p>
+          <div class="flex flex-wrap gap-4 pt-2">
+            <button onclick="openRFQModal()" class="px-6 py-3.5 rounded-xl bg-amberbrand-500 hover:bg-amberbrand-600 text-navy-900 font-bold shadow-lg shadow-amberbrand-500/20 transition flex items-center gap-2">
+              <i class="fa-solid fa-clipboard-check"></i> Book Inspection / RFQ
+            </button>
+            <a href="#services" class="px-6 py-3.5 rounded-xl bg-white/10 hover:bg-white/15 border border-white/20 text-white font-semibold transition flex items-center gap-2">
+              Explore Services <i class="fa-solid fa-arrow-down text-xs"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5">
+          <div class="grid grid-cols-2 gap-4">
+            <div class="bg-white/5 border border-white/10 rounded-2xl p-6 backdrop-blur">
+              <div class="text-3xl sm:text-4xl font-extrabold text-amberbrand-500 counter" data-target="500">0</div>
+              <div class="text-xs uppercase tracking-wider text-slate-300 mt-1">Inspections Delivered</div>
+            </div>
+            <div class="bg-white/5 border border-white/10 rounded-2xl p-6 backdrop-blur">
+              <div class="text-3xl sm:text-4xl font-extrabold text-white"><span class="counter" data-target="99">0</span>%</div>
+              <div class="text-xs uppercase tracking-wider text-slate-300 mt-1">On-Time Reporting</div>
+            </div>
+            <div class="bg-white/5 border border-white/10 rounded-2xl p-6 backdrop-blur">
+              <div class="text-3xl sm:text-4xl font-extrabold text-white"><span class="counter" data-target="24">0</span>×7</div>
+              <div class="text-xs uppercase tracking-wider text-slate-300 mt-1">Rapid Mobilization</div>
+            </div>
+            <div class="bg-white/5 border border-white/10 rounded-2xl p-6 backdrop-blur">
+              <div class="text-3xl sm:text-4xl font-extrabold text-amberbrand-500"><span class="counter" data-target="6">0</span>+</div>
+              <div class="text-xs uppercase tracking-wider text-slate-300 mt-1">Core Service Verticals</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Directory -->
+  <section id="services" class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10 reveal">
+      <div>
+        <span class="text-amberbrand-600 font-semibold text-sm uppercase tracking-wider">Our Expertise</span>
+        <h2 class="text-3xl sm:text-4xl font-bold text-navy-900 mt-1">Industrial Services Directory</h2>
+        <p class="text-slate-600 mt-2 max-w-2xl">Filter by service category and click any card to pre-fill an instant Inspection / RFQ request.</p>
+      </div>
+      <div class="flex flex-wrap gap-2" id="filterButtons">
+        <button data-filter="all" class="filter-btn px-4 py-2 rounded-lg text-sm font-semibold bg-navy-800 text-white shadow">All</button>
+        <button data-filter="inspection" class="filter-btn px-4 py-2 rounded-lg text-sm font-medium bg-white border border-slate-200 text-slate-700 hover:border-navy-800">Inspection</button>
+        <button data-filter="testing" class="filter-btn px-4 py-2 rounded-lg text-sm font-medium bg-white border border-slate-200 text-slate-700 hover:border-navy-800">NDT &amp; Testing</button>
+        <button data-filter="certification" class="filter-btn px-4 py-2 rounded-lg text-sm font-medium bg-white border border-slate-200 text-slate-700 hover:border-navy-800">Certification</button>
+        <button data-filter="resources" class="filter-btn px-4 py-2 rounded-lg text-sm font-medium bg-white border border-slate-200 text-slate-700 hover:border-navy-800">Resources</button>
+      </div>
+    </div>
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6" id="servicesGrid">
+      <!-- Populated by JS -->
+    </div>
+  </section>
+
+  <!-- Capabilities & Differentiators -->
+  <section id="capabilities" class="py-20 bg-navy-900 text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-12 items-start">
+        <div class="lg:col-span-5 reveal">
+          <span class="text-amberbrand-500 font-semibold text-sm uppercase tracking-wider">Operational Strength</span>
+          <h2 class="text-3xl sm:text-4xl font-bold mt-1">Why Industry Leaders Choose STEM Group</h2>
+          <p class="text-slate-300 mt-4 leading-relaxed">
+            Our engineers and inspectors operate with technical rigor, digital reporting discipline, and complete impartiality—safeguarding asset integrity from raw material to final commissioning.
+          </p>
+
+          <div class="mt-8 space-y-5">
+            <div>
+              <div class="flex justify-between text-sm mb-1.5">
+                <span class="font-medium text-slate-200">Inspection Compliance &amp; Reporting</span>
+                <span class="text-amberbrand-500 font-bold">100%</span>
+              </div>
+              <div class="w-full h-2.5 bg-white/10 rounded-full overflow-hidden">
+                <div class="cap-bar h-full bg-gradient-to-r from-amberbrand-500 to-amberbrand-600 rounded-full transition-all duration-1000" style="width: 0%" data-width="100%"></div>
+              </div>
+            </div>
+            <div>
+              <div class="flex justify-between text-sm mb-1.5">
+                <span class="font-medium text-slate-200">Impartiality &amp; Ethical Standards</span>
+                <span class="text-amberbrand-500 font-bold">100%</span>
+              </div>
+              <div class="w-full h-2.5 bg-white/10 rounded-full overflow-hidden">
+                <div class="cap-bar h-full bg-gradient-to-r from-amberbrand-500 to-amberbrand-600 rounded-full transition-all duration-1000" style="width: 0%" data-width="100%"></div>
+              </div>
+            </div>
+            <div>
+              <div class="flex justify-between text-sm mb-1.5">
+                <span class="font-medium text-slate-200">Turnaround &amp; Mobilization Readiness</span>
+                <span class="text-amberbrand-500 font-bold">98%</span>
+              </div>
+              <div class="w-full h-2.5 bg-white/10 rounded-full overflow-hidden">
+                <div class="cap-bar h-full bg-gradient-to-r from-amberbrand-500 to-amberbrand-600 rounded-full transition-all duration-1000" style="width: 0%" data-width="98%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7 grid sm:grid-cols-2 gap-5 reveal">
+          <div class="p-6 rounded-2xl bg-white/5 border border-white/10 hover:border-amberbrand-500/50 transition">
+            <i class="fa-solid fa-user-tie text-amberbrand-500 text-2xl mb-3"></i>
+            <h3 class="font-bold text-lg">Certified Inspectors</h3>
+            <p class="text-sm text-slate-300 mt-1.5">Qualified ASNT, CSWIP, API, and ISO lead auditors ready for rapid site deployment.</p>
+          </div>
+          <div class="p-6 rounded-2xl bg-white/5 border border-white/10 hover:border-amberbrand-500/50 transition">
+            <i class="fa-solid fa-bolt text-amberbrand-500 text-2xl mb-3"></i>
+            <h3 class="font-bold text-lg">Fast Mobilization</h3>
+            <p class="text-sm text-slate-300 mt-1.5">24×7 coordination for urgent witness points, factory acceptance tests (FAT), and shutdowns.</p>
+          </div>
+          <div class="p-6 rounded-2xl bg-white/5 border border-white/10 hover:border-amberbrand-500/50 transition">
+            <i class="fa-solid fa-file-circle-check text-amberbrand-500 text-2xl mb-3"></i>
+            <h3 class="font-bold text-lg">Traceable Reports</h3>
+            <p class="text-sm text-slate-300 mt-1.5">Digital inspection release notes (IRN), NCR tracking, and photo-documented evidence.</p>
+          </div>
+          <div class="p-6 rounded-2xl bg-white/5 border border-white/10 hover:border-amberbrand-500/50 transition">
+            <i class="fa-solid fa-scale-balanced text-amberbrand-500 text-2xl mb-3"></i>
+            <h3 class="font-bold text-lg">Strict Impartiality</h3>
+            <p class="text-sm text-slate-300 mt-1.5">Independent third-party verification free from commercial or vendor conflicts of interest.</p>
+          </div>
+          <div class="p-6 rounded-2xl bg-white/5 border border-white/10 hover:border-amberbrand-500/50 transition">
+            <i class="fa-solid fa-industry text-amberbrand-500 text-2xl mb-3"></i>
+            <h3 class="font-bold text-lg">Multi-Sector Reach</h3>
+            <p class="text-sm text-slate-300 mt-1.5">Serving Oil &amp; Gas, Power, Renewables, Metro/Rail, Petrochemicals, and Heavy Engineering.</p>
+          </div>
+          <div class="p-6 rounded-2xl bg-white/5 border border-white/10 hover:border-amberbrand-500/50 transition">
+            <i class="fa-solid fa-handshake-angle text-amberbrand-500 text-2xl mb-3"></i>
+            <h3 class="font-bold text-lg">Dedicated Coordination</h3>
+            <p class="text-sm text-slate-300 mt-1.5">Single-point project coordinators managing multi-location vendor expediting and schedules.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Core Values -->
+  <section id="values" class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center max-w-2xl mx-auto mb-12 reveal">
+      <span class="text-amberbrand-600 font-semibold text-sm uppercase tracking-wider">How We Work</span>
+      <h2 class="text-3xl sm:text-4xl font-bold text-navy-900 mt-1">Our Core Values</h2>
+    </div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 reveal">
+      <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm hover:shadow-md transition">
+        <div class="w-12 h-12 rounded-xl bg-navy-800 text-amberbrand-500 flex items-center justify-center text-xl mb-4">
+          <i class="fa-solid fa-shield"></i>
+        </div>
+        <h3 class="font-bold text-navy-900 text-lg">Integrity</h3>
+        <p class="text-sm text-slate-600 mt-2">Honest, unbiased technical assessments adhering strictly to applicable codes and standards.</p>
+      </div>
+      <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm hover:shadow-md transition">
+        <div class="w-12 h-12 rounded-xl bg-navy-800 text-amberbrand-500 flex items-center justify-center text-xl mb-4">
+          <i class="fa-solid fa-eye"></i>
+        </div>
+        <h3 class="font-bold text-navy-900 text-lg">Transparency</h3>
+        <p class="text-sm text-slate-600 mt-2">Clear communication, real-time non-conformance alerts, and fully documented audit trails.</p>
+      </div>
+      <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm hover:shadow-md transition">
+        <div class="w-12 h-12 rounded-xl bg-navy-800 text-amberbrand-500 flex items-center justify-center text-xl mb-4">
+          <i class="fa-solid fa-people-group"></i>
+        </div>
+        <h3 class="font-bold text-navy-900 text-lg">Empowerment</h3>
+        <p class="text-sm text-slate-600 mt-2">Investing in continuous inspector certification, safety training, and modern field tools.</p>
+      </div>
+      <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm hover:shadow-md transition">
+        <div class="w-12 h-12 rounded-xl bg-navy-800 text-amberbrand-500 flex items-center justify-center text-xl mb-4">
+          <i class="fa-solid fa-award"></i>
+        </div>
+        <h3 class="font-bold text-navy-900 text-lg">Excellence</h3>
+        <p class="text-sm text-slate-600 mt-2">Relentless focus on precision, timely deliverables, and zero-defect client satisfaction.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA & Contact Footer -->
+  <footer id="contact" class="bg-navy-800 text-slate-300 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+      <div class="bg-gradient-to-r from-navy-900 to-navy-700 border border-white/10 rounded-3xl p-8 sm:p-12 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-8 mb-12">
+        <div>
+          <h2 class="text-2xl sm:text-3xl font-bold text-white">Need Rapid Inspection or Vendor Expediting?</h2>
+          <p class="text-slate-300 mt-2 max-w-xl">Share your ITP, drawing reference, or location to receive an instant RFQ reference number and coordinator callback.</p>
+        </div>
+        <button onclick="openRFQModal()" class="shrink-0 px-7 py-4 rounded-xl bg-amberbrand-500 hover:bg-amberbrand-600 text-navy-900 font-bold shadow-lg transition flex items-center gap-2">
+          <i class="fa-solid fa-paper-plane"></i> Launch RFQ Form
+        </button>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-8 text-sm pb-8 border-b border-white/10">
+        <div>
+          <div class="text-white font-bold text-lg mb-2">STEM <span class="text-amberbrand-500">GROUP</span></div>
+          <p class="text-slate-400 leading-relaxed">Independent Third-Party Inspection (TPI), Certification, NDT Testing, Expediting, and Conformity Assessment.</p>
+        </div>
+        <div>
+          <div class="text-white font-semibold mb-3">Quick Links</div>
+          <ul class="space-y-2">
+            <li><a href="#services" class="hover:text-amberbrand-500 transition">Services Directory</a></li>
+            <li><a href="#capabilities" class="hover:text-amberbrand-500 transition">Operational Capabilities</a></li>
+            <li><a href="#values" class="hover:text-amberbrand-500 transition">Core Values</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="text-white font-semibold mb-3">Direct Contact</div>
+          <ul class="space-y-2">
+            <li><a href="mailto:info@stemgroup.co.in" class="hover:text-amberbrand-500 transition flex items-center gap-2"><i class="fa-solid fa-envelope text-amberbrand-500"></i> info@stemgroup.co.in</a></li>
+            <li class="flex items-center gap-2"><i class="fa-solid fa-globe text-amberbrand-500"></i> https://stemgroup.co.in/</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-400 gap-2">
+        <span>© <span id="year"></span> STEM Group. Dynamic Redesign Demo.</span>
+        <span>Built as a single-file responsive HTML prototype</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- RFQ Modal -->
+  <div id="rfqModal" class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-navy-900/80 backdrop-blur-sm">
+    <div class="bg-white rounded-2xl shadow-2xl max-w-lg w-full overflow-hidden max-h-[90vh] flex flex-col">
+      <div class="bg-navy-800 text-white px-6 py-4 flex items-center justify-between">
+        <div>
+          <h3 class="font-bold text-lg">Request Inspection Quote (RFQ)</h3>
+          <p class="text-xs text-slate-300">Generate an instant reference &amp; dispatch via Email / WhatsApp</p>
+        </div>
+        <button onclick="closeRFQModal()" class="text-slate-300 hover:text-white text-xl leading-none">&times;</button>
+      </div>
+
+      <form id="rfqForm" class="p-6 space-y-4 overflow-y-auto">
+        <div class="grid sm:grid-cols-2 gap-4">
+          <div>
+            <label class="block text-xs font-semibold text-slate-700 mb-1">Full Name *</label>
+            <input type="text" id="rfqName" required placeholder="e.g., Rajesh Kumar" class="w-full px-3 py-2 rounded-lg border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-amberbrand-500" />
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-slate-700 mb-1">Company *</label>
+            <input type="text" id="rfqCompany" required placeholder="Company Name" class="w-full px-3 py-2 rounded-lg border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-amberbrand-500" />
+          </div>
+        </div>
+        <div class="grid sm:grid-cols-2 gap-4">
+          <div>
+            <label class="block text-xs font-semibold text-slate-700 mb-1">Email *</label>
+            <input type="email" id="rfqEmail" required placeholder="you@company.com" class="w-full px-3 py-2 rounded-lg border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-amberbrand-500" />
+          </div>
+          <div>
+            <label class="block text-xs font-semibold text-slate-700 mb-1">Phone / WhatsApp *</label>
+            <input type="tel" id="rfqPhone" required placeholder="+91 XXXXX XXXXX" class="w-full px-3 py-2 rounded-lg border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-amberbrand-500" />
+          </div>
+        </div>
+        <div>
+          <label class="block text-xs font-semibold text-slate-700 mb-1">Service Required *</label>
+          <select id="rfqService" required class="w-full px-3 py-2 rounded-lg border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-amberbrand-500">
+            <option value="Third-Party Inspection (TPI)">Third-Party Inspection (TPI)</option>
+            <option value="NDT &amp; Destructive Testing">NDT &amp; Destructive Testing</option>
+            <option value="Vendor Expediting &amp; Audits">Vendor Expediting &amp; Audits</option>
+            <option value="Management System Certification">Management System Certification</option>
+            <option value="Conformity Assessment &amp; CE/Product">Conformity Assessment &amp; Product Cert</option>
+            <option value="Technical Resource Management">Technical Resource Management</option>
+          </select>
+        </div>
+        <div>
+          <label class="block text-xs font-semibold text-slate-700 mb-1">Location &amp; Scope Details</label>
+          <textarea id="rfqNotes" rows="3" placeholder="Inspection location, equipment/material, expected date..." class="w-full px-3 py-2 rounded-lg border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-amberbrand-500"></textarea>
+        </div>
+        <button type="submit" class="w-full py-3 rounded-xl bg-amberbrand-500 hover:bg-amberbrand-600 text-navy-900 font-bold shadow transition">
+          Generate RFQ Reference
+        </button>
+      </form>
+
+      <div id="rfqResult" class="hidden p-6 space-y-4 overflow-y-auto">
+        <div class="bg-emerald-50 border border-emerald-200 rounded-xl p-4 text-center">
+          <i class="fa-solid fa-circle-check text-emerald-600 text-3xl mb-2"></i>
+          <div class="text-xs uppercase tracking-wider text-emerald-700 font-semibold">RFQ Reference Generated</div>
+          <div id="rfqRefCode" class="text-2xl font-extrabold text-navy-900 mt-1"></div>
+        </div>
+        <pre id="rfqSummaryText" class="bg-slate-100 p-3 rounded-lg text-xs text-slate-700 whitespace-pre-wrap font-mono"></pre>
+        <div class="grid grid-cols-3 gap-2">
+          <button onclick="copyRFQ()" class="py-2.5 px-3 rounded-lg bg-slate-800 hover:bg-slate-900 text-white text-xs font-semibold flex items-center justify-center gap-1.5">
+            <i class="fa-regular fa-copy"></i> Copy
+          </button>
+          <a id="rfqWhatsAppLink" target="_blank" class="py-2.5 px-3 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold flex items-center justify-center gap-1.5">
+            <i class="fa-brands fa-whatsapp"></i> WhatsApp
+          </a>
+          <a id="rfqEmailLink" class="py-2.5 px-3 rounded-lg bg-amberbrand-500 hover:bg-amberbrand-600 text-navy-900 text-xs font-semibold flex items-center justify-center gap-1.5">
+            <i class="fa-solid fa-envelope"></i> Email
+          </a>
+        </div>
+        <button onclick="resetRFQ()" class="w-full py-2 text-xs font-semibold text-slate-500 hover:text-navy-900">Create Another Inquiry</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const services = [
+      {
+        title: "Third-Party Inspection (TPI)",
+        category: "inspection",
+        icon: "fa-magnifying-glass-chart",
+        desc: "Stage-wise, witness-point, and final inspection of mechanical, electrical, piping, and pressure equipment against ITP & international codes.",
+        tags: ["FAT", "ASME/API", "IRN"]
+      },
+      {
+        title: "NDT & Destructive Testing",
+        category: "testing",
+        icon: "fa-wave-square",
+        desc: "Non-Destructive Testing (RT, UT, MT, PT, VT) and laboratory verification performed by certified ASNT Level II & III professionals.",
+        tags: ["UT/RT/MT/PT", "PMI", "Lab Witness"]
+      },
+      {
+        title: "Vendor Expediting & Audits",
+        category: "inspection",
+        icon: "fa-truck-fast",
+        desc: "Proactive schedule tracking, shop-floor progress verification, bottleneck resolution, and vendor capability assessments.",
+        tags: ["Shop Audit", "Progress", "On-Time"]
+      },
+      {
+        title: "Management System Certification",
+        category: "certification",
+        icon: "fa-certificate",
+        desc: "Gap assessment, documentation audits, and readiness support for ISO 9001, ISO 14001, ISO 45001, and sector-specific standards.",
+        tags: ["ISO 9001", "ISO 14001", "ISO 45001"]
+      },
+      {
+        title: "Conformity Assessment & Product",
+        category: "certification",
+        icon: "fa-stamp",
+        desc: "Pre-shipment inspection, technical dossier verification, and regulatory conformity assurance for domestic and export consignments.",
+        tags: ["PSI", "Compliance", "Export"]
+      },
+      {
+        title: "Technical Resource Management",
+        category: "resources",
+        icon: "fa-users-gear",
+        desc: "Contract deployment of experienced QA/QC inspectors, welding engineers, safety officers, and site coordinators on demand.",
+        tags: ["QA/QC", "Staffing", "On-Site"]
+      }
+    ];
+
+    const grid = document.getElementById('servicesGrid');
+    function renderServices(filter = 'all') {
+      const list = filter === 'all' ? services : services.filter(s => s.category === filter);
+      grid.innerHTML = list.map(s => `
+        <div onclick="openRFQModal('${s.title}')" class="cursor-pointer group bg-white rounded-2xl border border-slate-200 p-6 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all flex flex-col justify-between">
+          <div>
+            <div class="w-12 h-12 rounded-xl bg-navy-800/5 group-hover:bg-amberbrand-500 text-navy-800 group-hover:text-navy-900 flex items-center justify-center text-xl transition mb-4">
+              <i class="fa-solid ${s.icon}"></i>
+            </div>
+            <h3 class="font-bold text-lg text-navy-900 group-hover:text-amberbrand-600 transition">${s.title}</h3>
+            <p class="text-sm text-slate-600 mt-2 leading-relaxed">${s.desc}</p>
+          </div>
+          <div class="mt-5 pt-4 border-t border-slate-100 flex items-center justify-between">
+            <div class="flex flex-wrap gap-1.5">
+              ${s.tags.map(t => `<span class="text-[11px] font-medium px-2 py-0.5 rounded bg-slate-100 text-slate-600">${t}</span>`).join('')}
+            </div>
+            <span class="text-xs font-bold text-navy-800 group-hover:text-amberbrand-600 flex items-center gap-1">
+              RFQ <i class="fa-solid fa-arrow-right text-[10px]"></i>
+            </span>
+          </div>
+        </div>
+      `).join('');
+    }
+    renderServices();
+
+    document.querySelectorAll('.filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.filter-btn').forEach(b => {
+          b.className = 'filter-btn px-4 py-2 rounded-lg text-sm font-medium bg-white border border-slate-200 text-slate-700 hover:border-navy-800';
+        });
+        btn.className = 'filter-btn px-4 py-2 rounded-lg text-sm font-semibold bg-navy-800 text-white shadow';
+        renderServices(btn.dataset.filter);
+      });
+    });
+
+    function toggleMobileMenu() {
+      document.getElementById('mobileMenu').classList.add('hidden');
+    }
+
+    // RFQ Modal Logic
+    let latestSummary = '';
+    function openRFQModal(preselectService) {
+      if (preselectService) {
+        const sel = document.getElementById('rfqService');
+        for (let opt of sel.options) {
+          if (opt.value.includes(preselectService.split(' ')[0])) {
+            sel.value = opt.value;
+            break;
+          }
+        }
+      }
+      document.getElementById('rfqModal').classList.remove('hidden');
+    }
+    function closeRFQModal() {
+      document.getElementById('rfqModal').classList.add('hidden');
+    }
+    function resetRFQ() {
+      document.getElementById('rfqForm').reset();
+      document.getElementById('rfqForm').classList.remove('hidden');
+      document.getElementById('rfqResult').classList.add('hidden');
+    }
+
+    document.getElementById('rfqForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const rand = Math.floor(1000 + Math.random() * 9000);
+      const ref = `STEM-RFQ-2027-${rand}`;
+      const name = document.getElementById('rfqName').value.trim();
+      const company = document.getElementById('rfqCompany').value.trim();
+      const email = document.getElementById('rfqEmail').value.trim();
+      const phone = document.getElementById('rfqPhone').value.trim();
+      const service = document.getElementById('rfqService').value;
+      const notes = document.getElementById('rfqNotes').value.trim() || 'N/A';
+
+      latestSummary = `Ref: ${ref}\nName: ${name}\nCompany: ${company}\nEmail: ${email}\nPhone: ${phone}\nService: ${service}\nDetails: ${notes}`;
+      document.getElementById('rfqRefCode').textContent = ref;
+      document.getElementById('rfqSummaryText').textContent = latestSummary;
+      document.getElementById('rfqWhatsAppLink').href = `https://wa.me/?text=${encodeURIComponent(latestSummary)}`;
+      document.getElementById('rfqEmailLink').href = `mailto:info@stemgroup.co.in?subject=${encodeURIComponent('Inspection RFQ - ' + ref)}&body=${encodeURIComponent(latestSummary)}`;
+
+      document.getElementById('rfqForm').classList.add('hidden');
+      document.getElementById('rfqResult').classList.remove('hidden');
+    });
+
+    function copyRFQ() {
+      navigator.clipboard.writeText(latestSummary).then(() => alert('RFQ summary copied to clipboard!'));
+    }
+
+    // Counters & Reveal Animations
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          entry.target.querySelectorAll('.cap-bar').forEach(bar => {
+            bar.style.width = bar.dataset.width;
+          });
+        }
+      });
+    }, { threshold: 0.15 });
+
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+    document.querySelectorAll('.counter').forEach(counter => {
+      const target = +counter.dataset.target;
+      const step = Math.max(1, Math.ceil(target / 40));
+      let current = 0;
+      const timer = setInterval(() => {
+        current += step;
+        if (current >= target) {
+          counter.textContent = target;
+          clearInterval(timer);
+        } else {
+          counter.textContent = current;
+        }
+      }, 30);
+    });
+  </script>
+</body>
+</html>
